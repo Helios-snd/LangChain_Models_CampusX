@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .env
 .vscode/
+/gitcommands for future commits.txt
